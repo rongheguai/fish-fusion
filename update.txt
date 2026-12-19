@@ -1,5 +1,5 @@
 version=3.9.2
 url=FishFusion.exe
-md5=eef5dc5d5b7f886348140cb15be068cc
-notes=本次为小版本更新，可选升级；修复出线停在3.0~3.5米（如3.21米）且低力度时长时间不入户的问题（3.0~3.5米出线连续10秒不动且力度<5%按停在网边放宽抄网，抄网守卫同步放宽到3.5米）；其余沿用3.9.1规则：每天首次启动才联网检查一次云端，连不上照常用；暂不强制更新，需更新请手动点「更新」；连续5个启动日连不上云端将自动卸载本程序
-sig=PWUGRWd7Lqm9bw8H01FDybeFUoK0mgn/F4D1xsENz5YzC4Y69Wxjbt5SO5lVh9wnpO5QPbf0qNjV+V8GXURMedFFLKDXNBt37GjXc80mokIfSMKfSVgLuO6/NQIWu0wkSsdu04GNrRbBKdck/VvZETUGBdhgpyEly+GQiQQp5Nn5+5YPg2CdJ5uiZT9di+FzscCYIGA14vqa+BPBslK1bdRR/A++jQroYILFgRdVHcZvkh0N/DIPAwZPGG4jcBZGh/CQPP+E4c881xoawXL0uBorgvuELPxGkiN7WnSyNiIeiJioRhO34cwcvLrSQzYdaU9elHEitZB7SCmEt6NNrQ==
+md5=854388302d341b8f998cc90626c5396d
+notes=本次为3.9.2覆盖同步（可选升级）；新增手持竿鱼饵/路亚拟饵检测，无饵时所有手持竿统一显示「杆号 未抛竿 无饵」并按无饵拦截自动抛竿；炸线改按手持竿无饵状态判定，中鱼结束未入护且无饵才触发推送/暂停；其余沿用3.9.2规则：每天首次启动联网检查，连不上照常用；暂不强制更新，需更新手动点「更新」；连续5个启动日连不上云端自动卸载
+sig=JZvzSeGVG//iasmXdX3cSDwBKL+uFKFxXKRQhDASjfr5ugRJlncAK4PZVpmyyUj/eAPeCJffq3e1oRSVos6s+uSFnmUG720bUBrhcpvcBr2F8Sx7aBosl1rdXaw4gy3Fp/XYo34xfj3ETGDzlIUo24FDMOmqT99VXT/+5t6NgtKnofr71GKJPHUU3ybHCs04bEebahll3VpVrLXM87P2CfZ4En+OYtT6KrHKJDM2jxbUdvE5ygLjcYgdD5CEcRHEowNrmlQUg9mY5WqBx+wisDD1njlhj6aN9lHxY2qsFXBagkGeRcY+XL5MDwVzoJHZksmwduEjjf3/4B0V7KXSsA==
