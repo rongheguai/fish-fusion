@@ -1,5 +1,5 @@
-version=3.9.6
+version=3.9.7
 url=FishFusion.exe
-md5=95717c8a7ba96ee9e0c99f87fbe1c11b
-notes=3.9.6：新增「自动捕获+自动制作（后台）」：捕获与制作均可后台挂机，不移动鼠标、不抢焦点；制作只需打开到制作页面会自动识别并点击「制作」按钮；捕获按下鼠标后等待3.5秒，自动判定结算「确定」页并后台按空格，补体约1秒2次（低于70%开始、85%停），换地图后闪电条读数自动恢复；全酒水扫描并按4号键快捷槽识别当前酒种，换酒按F3即显示当前酒种剩余份数；启动固定先弹「选择模式」窗口；修复星/蓝鱼入户酒水闸门等问题。
-sig=PfMA4dXNWgEpo21ySuU4Kqt353l1MFnbJlJRzv0fScAM7sK0cj1zVVVVLkMZ0xzwrYdh5JR4Z4PDJ+EYmoBy6PdMhVPj8PvRRI0DQaoQVaZr1fJQ3L8DqTWqvC4E6TMlbtxPed1Y674fmXAdgEAenRi2Xai887J82G44VrvcimpOZTR4f+h4ITlsZyq/K9OCUWT5Adb3mLgb6g4dhX68vZLhah66JU+/DHXk6BtwgUWYFfah44FA7cmbE898tba8nZYoPULABefOVE9NWyBwRxQSk559C3vc16fke67AuUKgnhvwf8TrlSKfqbo+xJbRX+DNB6ojAl+VuJIO6n+AlA==
+md5=469a8591d9a02d7055ccce19e6b07f1d
+notes=3.9.7：捕获与制作点击后改为等待结算「确定 [Space]」页面出现并后台按空格，按空格关页后立即继续下一次左键，不再固定等 3.5 秒；修复捕获第二轮卡在「等待捕获结算页面」的问题（结算页关闭后第一次后台左键会被游戏吞掉，1.5 秒后自动补点捕获，制作不补点）；捕获自动补体调整为余量≤75%开始、达到80%停止；制作同样识别结算「确定」页面。
+sig=DxICZC/KCyZ5BnWjXA2peXxq8Vrxe6dVGXdmEKOed9qoBUJUsJVDaEmuS9JOUwILeWOOrUObwv8ZVNXp+XeZO1yKNJS7j46/0QTfc+MUNbB058WaAR0hu9VQOZwPYQwDVbv9rWKg/ibEa44P5p5BUGmRLr7MhJwkzDgqwkuFuefcSrVpzTfToIaovpSgxFE+/jbxQLum2xTxO1AwrqEPI6svVJXJFZcCTY45LabpDUKl+76IFUFwZfzMBBnrPALoBAazxy2LCBImImuM8lETIW6CZbTn/4Odva9mCSAA1Q0bmdcrQJOlEccQhv3WBl0JBYdvh14PKkGaMHiZzaB08w==
