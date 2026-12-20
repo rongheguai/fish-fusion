@@ -1,5 +1,5 @@
-version=3.9.8
+version=4.0.0.0
 url=FishFusion.exe
-md5=3eca582aa8027642f91a496a8d85116a
-notes=3.9.8：新增底钓三杆手法（按 1→2→3 自动拿杆抛竿，卡米左键与抛竿后 -120 摩擦，按 0 放杆架；鱼显上鱼等 2 秒后按中鱼先后顺序拿杆收鱼入户，多根同时上鱼时先收先上鱼的，收完再重抛）；捕获/制作窗口打开时点锁让出 F2/F3/F4 热键，避免互相触发；含 3.9.7 捕获/制作结算页驱动、捕获自动补点、补体上限 80% 等改动。
-sig=R6xRWevsfYHdIyTzS6HWZPNT8vc6UVg1GPngPtfpPma4Ke8eJRf2SMDz/d5ayCvKTBUvGAl1TqQNBGvhKmZ3i3uSoRQbaevgKZxMlh1K3A0Kc3Kz9t0QEdU5g+V++3haL52LpyTXSWItEn/V2fEdQ7jK0WrILdEHBYPgUwQZGj4mHJEJG4JcG7lD3mctuXL1GAvZrb9/5dIHhmLFwcn8NeRNbuoIiO1kbwVo0nzC/sO4gS13o98ApipwJWmKU/LpqD1VHp+SbUueFLJl5IT3Nfz9FGzBo6pX6H9WnF0R69Io6n3LpVtApMlcfQG8EG6cGKJwRH9V7epCo9JgqreC/g==
+md5=5f6bef9ce71ae6b5f062184cea7896f4
+notes=4.0.0.0：底钓与全模式统一切窗/最小化自愈（暂停恢复不沿用旧超时，自动重按收线 Shift+左键、当前手法键、入户长按右键）；底钓按鱼显实际快捷栏杆号自适应（如 2、3 号杆只用 2→3，1、3 号杆只用 1→3，只有一根杆只跑对应槽位号，不重新编号）；含 3.9.8 底钓三杆手法、卡米左键、抛竿后 -120、鱼显上鱼等 2 秒、按中鱼先后顺序收鱼、捕获/制作热键隔离等全部改动。
+sig=PnJMNWSVeDm8S/InpqxwOxQthSTDgny77Gk/1VNqzedeELZQA7YcJe/t+/Ee4jYPyNeTBW5pLGxS0G9u4fzc0acg0pK3xn+z3uJPA/0JjqCVGKACnoefISszX2Wu1W10OGVqLzxoTtuST4YNMFidurIV1TYI9u9FI2K8gzAIuqb/rczossjK0id0wzXCF1w1dNmi3zMP2UltSKSeCucmv2hSYz82WpNcR44wFYvV5U/Jr3JdEaiBogN3RQIhUvMmIbDnhFiuC4lXfRAeO4WtswQh1a6P5GIxSlekKs2GIOeEmr9GwxiaSdZ10HwhKm/UP6zQ6PSOvue9R0qrv61NAQ==
