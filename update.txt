@@ -1,5 +1,5 @@
-version=4.0.0.1
+version=4.0.0.2
 url=FishFusion.exe
-md5=bdb2a8a2b6203c04909b4a02cdb631ee
-notes=4.0.0.1：修复不同游戏分辨率/窗口尺寸下制作模式找不到「制作」按钮的问题（改为实时换算坐标并自动选中底部按钮）；自动抛竿/补抛/闲置看门狗新增当前手持必须是鱼竿的校验，空手或手持工具不再按左键挖土；增强捕获/制作窗口热键隔离；含 4.0.0.0 底钓与全模式统一切窗/最小化自愈、底钓按鱼显实际快捷栏杆号自适应及 3.9.8 全部改动。
-sig=ilD+9DlY1hvxZoB7wBS+uk8ql96dTV5ICvQcLSpqotebTa2rhzSD5T5W7snDZbTuw+R7NKvNDA249PUeqXizIULvrpY7OR7SpZCc+AYjzJ1PdUIXLeN0cLk2Xt2Yjkb9TPtwVwntzf/J+PnGhEFo0F25kV6k7GQPc9R2UhqADRmPzVvG7iHdk8qTmfVRkOU26VIbvPMkH08cAeoguubf+K+GkL4nZV4n+TCs3UIfCEEszC3xkljxKEwpzZJvT4JrYB2bN71AVLhfRaKwGC76f1Vsqe+jFKx5+iueStXB/3al3TlNcRO21P+HEmUjtOjy94sUhqzsP7nrTrhgzKlQMw==
+md5=259e9e43017ccb2b21e2806e9a6dba0f
+notes=4.0.0.2
+sig=ALwwmoUYT/JvsCcMG57+7YgtCEa2uJEG3HthWgm6TaBKaf6Iqv77OTHr/63d3DZ4auVFCBrwhkeJhZLZ83x5k4EOwBlcaJdfg2GTO9yPs29B6CHu7WxUpFgDG1VoBCRROjutqfrZ1N3IZjHoHsrUoNxtezBixDsS8HBO9AuiNfh7g+zIxSq/l7SFP+LMK/0NkuatTi3wbmOC+3QzLTNyaM+td3bvxqRhh4wpdS5KDpysGwzdtIJCf9XxShHpAvAqJ+uN0yowNqDN2Bqabo5Z7uu/dVdfguKU6LLBGW7phsRQGfMxYm1q8f6N28lepL48T1TMmfeFZO2xL8piQa4Taw==
