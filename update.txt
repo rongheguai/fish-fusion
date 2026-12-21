@@ -1,5 +1,5 @@
 version=4.0.0.0
 url=FishFusion.exe
-md5=d5cbd9989a872abf0ecb9c1856bfe2cb
-notes=4.0.0.0 补丁（不升版本）：自动抛竿/补抛/闲置看门狗新增「当前手上必须拿着鱼竿」校验，空手或手持工具不再按左键挖土；增强捕获/制作窗口热键隔离，运行期间持有命名事件并识别窗口标题，F2/F3/F4 按下即时重查；含 4.0.0.0 底钓与全模式统一切窗/最小化自愈、底钓按鱼显实际快捷栏杆号自适应及 3.9.8 全部改动。
-sig=QpBf+NaZzYi5YXZ6iTHItK+/d6paaK+1GIQFGc3/yFoZH0lBOMH9kc86Kgnjr86rm/EYJ9Z0woaFPLgh4oyKVoFS08V4jeDALRHksGYtN7S88U59Qc+sf+QnncVKISh+SiYKIrR41OmCVslK+aeaXMoUOyMpQ6ICNqGV3+cnFfKu5Buw4AJ8TSKZKMPHl9+tEEB7ArYYQAKf9AA2DIQvpz6R0mcK+/uGPA74FsfEhRgxcV2wGw3sJ1yB58CtId6R6Zwl8EKjehNKStdYW8HlMBlWVw1dzA72LUEoa5zt6wbtc9PYKv3ap02ovlU0jnabylTfDsUOqc9HSyMYw3HFwA==
+md5=93da28acf33220bd2749425db0df7a42
+notes=4.0.0.0 补丁（不升版本）：制作模式定位「制作」按钮不再使用固定本地坐标范围，改为按所有「制作」标签结合当前 UIPanel 矩阵与窗口客户区实时换算，自动选中底部按钮，适配不同游戏分辨率和窗口尺寸；含此前自动抛竿/补抛必须手持鱼竿校验、捕获/制作窗口热键隔离增强及 4.0.0.0 底钓与全模式统一切窗/最小化自愈、底钓按鱼显实际快捷栏杆号自适应等全部改动。
+sig=N2UXJGOwO45f4dV1syEo7SnOF/w3RGleJIsdauariRKdAaXK03SOwfnrR43uFuc2F/SQ+QgwEpROtlFFbyYaeSoUjo36u/gARX7at2lFoTK0gbTDx2DXf+4pWABSBzqjPET7c+63s6pUZICFCecA8tAYS+aigRA74NwlvTa1P8RKaNpupHhW5zkIZhtByImuZlnlaqG/oOkxle0Gqziayt/BUttuVDVj0flAu2MruaUphpjQ9JLfPzmXwEIVmYFrLhmFcKvXFeMo+O3vT69ilWakIOawErWLkZJtjMoTfs8HOeJt6xkK+xNCoQJr0//Xdz3yqVj5SV120HJn3LxxnQ==
